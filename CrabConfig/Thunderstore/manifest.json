@@ -1,0 +1,10 @@
+{
+    "name": "CrabConfig",
+    "version_number": "1.0.0",
+    "description": "Adds a Mods button to the main and pause menus for editing your mods' configs in game.",
+    "website_url": "https://github.com/lammas321/CrabConfig/",
+    "dependencies": [
+        "BepInEx-BepInExPack_CrabGame-6.0.577",
+        "lammas123-CrabDevKit-1.5.0"
+    ]
+}

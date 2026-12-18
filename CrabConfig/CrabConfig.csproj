@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<AssemblyName>lammas123.CrabConfig</AssemblyName>
+		<Product>CrabConfig</Product>
+		<Version>1.0.0</Version>
+	</PropertyGroup>
+
+	<!-- Other mods yours uses, add Optional="true" to ones it also works without -->
+	<ItemGroup>
+		<ModReference Include="lammas123.CrabDevKit" />
+	</ItemGroup>
+
+	<!-- The game's assemblies, add or remove any from your profile's BepInEx/unhollowed folder -->
+	<ItemGroup>
+		<GameReference Include="Assembly-CSharp" />
+
+		<GameReference Include="Il2Cppmscorlib" />
+		<GameReference Include="Il2CppSystem" />
+		<GameReference Include="Il2CppSystem.Core" />
+
+		<GameReference Include="UnityEngine.CoreModule" />
+		<GameReference Include="UnityEngine.UI" />
+
+		<GameReference Include="Unity.TextMeshPro" />
+	</ItemGroup>
+
+	<Import Project="Build/CrabMod.targets" />
+</Project>
